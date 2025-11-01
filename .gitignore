@@ -1,0 +1,111 @@
+# ---------------------------
+# 🚫 PYTHON BASICS
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+
+# ---------------------------
+# 🧠 MACHINE LEARNING FILES
+# ---------------------------
+*.pkl
+*.joblib
+*.sav
+*.h5
+*.model
+*.bin
+*.npy
+*.npz
+
+# ---------------------------
+# 🧮 DATA FILES
+# ---------------------------
+*.csv
+*.xls
+*.xlsx
+*.ods
+*.json
+*.xml
+*.parquet
+*.db
+*.sqlite
+
+# ---------------------------
+# ⚙️ ENVIRONMENT & SECRETS
+# ---------------------------
+.env
+*.env
+*.ini
+*.toml
+secrets.json
+.secrets/
+.streamlit/secrets.toml
+
+# ---------------------------
+# 🧩 STREAMLIT & CACHE
+# ---------------------------
+.streamlit/logs/
+.streamlit/cache/
+.streamlit/config.toml
+.streamlit/credentials.toml
+.streamlit/environments/
+.streamlit/runtime/
+
+# ---------------------------
+# 📦 IDE & OS FILES
+# ---------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+
+# ---------------------------
+# 🧰 LOGS & TEMP FILES
+# ---------------------------
+*.log
+*.out
+*.err
+logs/
+temp/
+tmp/
+nohup.out
+
+# ---------------------------
+# 📸 GENERATED ASSETS
+# ---------------------------
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# ---------------------------
+# 🧪 TESTING / EXPERIMENTS
+# ---------------------------
+notebooks/
+experiments/
+__old__/
+drafts/
+test_*.py
+tests/
+
+# ---------------------------
+# ⚡ STREAMLIT DEPLOYMENT EXTRAS
+# ---------------------------
+# Keep only main app file(s)
+!ev_sales_app.py
+!requirements.txt
+!README.md
+!.gitignore
+".env" 
